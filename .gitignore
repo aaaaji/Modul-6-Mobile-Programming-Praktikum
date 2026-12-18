@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .dart_tool/
 .flutter-plugins
 .flutter-plugins-dependencies
@@ -26,3 +27,13 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+=======
+**/.dart_tool/
+**/build/
+**/.gradle/
+**/.idea/
+**/local.properties
+**/key.properties
+**/*.jks
+**/*.keystore
+>>>>>>> ce5bb6e5b5e0b8d5c7004af77a28a2a238650416
